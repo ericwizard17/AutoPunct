@@ -1,0 +1,25 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if needed later)
+node_modules/
+
+# Build artifacts
+dist/
+build/
+
+# Chrome Extension private keys
+*.pem
+

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoPunct</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">✍️</span>
+        <h1>AutoPunct</h1>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- Ana Aktif/Pasif Toggle -->
+      <div class="card">
+        <div class="card-row">
+          <div class="card-info">
+            <span class="card-label">Aktif</span>
+            <span class="card-hint" id="statusHint">Noktalama düzeltmeleri devre dışı</span>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="enabledToggle">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Dil Seçimi -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Dil</span>
+        </div>
+        <div class="card-row">
+          <label class="radio-option">
+            <input type="radio" name="language" value="tr" id="langTR">
+            <span class="radio-custom"></span>
+            <span class="radio-label">🇹🇷 Türkçe</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="language" value="en" id="langEN">
+            <span class="radio-custom"></span>
+            <span class="radio-label">🇬🇧 English</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Mod Seçimi -->
+      <div class="card">
+        <div class="card-header">
+          <span class="card-title">Mod</span>
+        </div>
+        <div class="card-column">
+          <label class="radio-option">
+            <input type="radio" name="mode" value="punctuation" id="modePunctuation">
+            <span class="radio-custom"></span>
+            <span class="radio-label">Sadece Noktalama</span>
+          </label>
+          <label class="radio-option">
+            <input type="radio" name="mode" value="full" id="modeFull">
+            <span class="radio-custom"></span>
+            <span class="radio-label">Noktalama + Düzeltme</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- İstatistikler -->
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="correctionCount">0</span>
+          <span class="stat-label">Düzeltme</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value" id="fieldCount">0</span>
+          <span class="stat-label">Aktif Alan</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span class="version">v1.0.0</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
